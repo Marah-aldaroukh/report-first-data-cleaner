@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.pyc
+*.csv
+cleaning_report.txt
+cleaning_log.txt
